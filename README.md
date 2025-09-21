@@ -1,2 +1,3 @@
 # CobaGitHub
 Tugas Praktikum metode komputasi coba github. Langkah-langkah membuat repository, markdown, profile README, Dan fitur-fitur Github lainnya.
+Hi-!! I'm Naisyah Tiara Dwi Rasikha, you can call me Nanai. I consider myself a professional, hardworking, and highly social individual with strong time and financial management skills. I am driven by a passion for continuous learning and curiosity. My academic and professional interests focus on seismic data processing within the oil and gas industry. Currently, I am pursuing my undergraduate degree at Universitas Gadjah Mada.
